@@ -1,15 +1,19 @@
 # Smart Garden field guide
 
-Start with one pot, one moisture probe and normal hand watering. The first trial asks whether the readings match what you observe in the soil. No pump or cloud service is required.
+Start with one pot and water it by hand. The first question is whether the probe follows what you observe in the soil. A number on its own cannot tell you when a plant needs water.
 
-## Start here
+| I want to... | Start here |
+| --- | --- |
+| Contribute without buying parts | [Try the sample readings](https://github.com/AlexanderStephenThompson/smart-garden/wiki/Try-the-sample-readings) |
+| Capture my first watering cycle | [Run a moisture trial](https://github.com/AlexanderStephenThompson/smart-garden/wiki/Run-a-moisture-trial) |
+| Understand gaps or conflicting readings | [Review a trial](https://github.com/AlexanderStephenThompson/smart-garden/wiki/Review-a-trial) |
 
-- **No hardware yet?** [Try the sample readings](https://github.com/AlexanderStephenThompson/smart-garden/blob/main/docs/wiki/Try-the-sample-readings.md) and spot the missing measurement.
-- **Ready to measure?** [Run a moisture trial](https://github.com/AlexanderStephenThompson/smart-garden/blob/main/docs/wiki/Run-a-moisture-trial.md) with a copyable observation sheet.
-- **Have a log?** [Review a trial](https://github.com/AlexanderStephenThompson/smart-garden/blob/main/docs/wiki/Review-a-trial.md) to investigate gaps, sudden jumps and conflicting readings.
+## Find work
 
-## Contribute
+[Work board](https://github.com/users/AlexanderStephenThompson/projects/6/views/1) | [By milestone](https://github.com/users/AlexanderStephenThompson/projects/6/views/2) | [No hardware needed](https://github.com/users/AlexanderStephenThompson/projects/6/views/3)
 
-[Choose a task](https://github.com/users/AlexanderStephenThompson/projects/6) | [Follow the milestones](https://github.com/AlexanderStephenThompson/smart-garden/milestones) | [Improve this guide](https://github.com/AlexanderStephenThompson/smart-garden/tree/main/docs/wiki)
+For a first contribution, pick [the example format](https://github.com/AlexanderStephenThompson/smart-garden/issues/2) or [the probe and board](https://github.com/AlexanderStephenThompson/smart-garden/issues/1). Each issue lists what to demonstrate. Link the result and note what you could not verify.
 
-Keep personal details, network credentials and private device logs out of public reports.
+## Improve the guide
+
+Edit [the Markdown sources](https://github.com/AlexanderStephenThompson/smart-garden/tree/main/docs/wiki) in a pull request. The [checks](https://github.com/AlexanderStephenThompson/smart-garden/actions/workflows/checks.yml) test local links, anchors and workflow syntax. They do not test hardware. Never include Wi-Fi credentials, private addresses or unedited device logs.
